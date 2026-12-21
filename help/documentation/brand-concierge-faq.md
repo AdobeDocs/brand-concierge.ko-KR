@@ -26,7 +26,7 @@ topic_v2:
     internal-label: Privacy
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 3b8de3b1e81e084333b7f6d2602494d13152780b
+source-git-commit: c1f41fdeb2783cd45dbbffcddee5880464032315
 workflow-type: tm+mt
 source-wordcount: '2782'
 ht-degree: 1%
@@ -116,7 +116,7 @@ Brand Concierge은 구성된 통합을 통해 사용할 수 있는 대화 컨텍
 
 ### 웹 사이트 URL 추가에는 연결된 모든 페이지와 PDF이 포함됩니까?
 
-아니요. 웹 사이트 URL을 통해, CSV 파일로, 또는 URL을 CSV로 제공하는 지식 소스를 연결합니다. 추가된 페이지의 모든 링크를 자동으로 수집하지는 않습니다. 해당 페이지에서 연결된 PDF을 포함하려면 PDF URL도 제공하십시오. 이 범위는 연결된 AEM Content AI 색인이 아닌 웹 사이트 링크에 적용됩니다. [웹 사이트 링크 정보 원본 만들기](knowledge-sources/knowledge-sources.md#create-a-website-links-knowledge-source)를 참조하세요.
+아니요. 웹 사이트 CSV 를 통해 URL 또는 CSV 파일을 통해 개별적으로 제공하는 지식 소스 크롤링을 연결합니다. 추가된 페이지의 모든 링크를 자동으로 수집하지는 않습니다. 해당 페이지에서 연결된 PDF을 포함하려면 PDF URL도 제공하십시오. 이 범위는 연결된 AEM Content AI 색인이 아닌 웹 사이트 링크에 적용됩니다. [웹 사이트 링크 정보 원본 만들기](knowledge-sources/knowledge-sources.md#create-a-website-links-knowledge-source)를 참조하세요.
 
 ### Brand Concierge이 승인된 FAQ 답변 단어를 단어 단위로 반복합니까?
 
