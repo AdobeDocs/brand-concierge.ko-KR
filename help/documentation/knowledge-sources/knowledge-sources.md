@@ -4,7 +4,7 @@ description: AEM Sites, 웹 사이트 링크 및 Brand Concierge에 대한 제�
 product_v2:
   - id: b6ee73fe-bdc6-47d9-99a2-80194514dd40
     internal-label: Brand Concierge
-source-git-commit: 79bc10f81631c3a1bc6a99f5c0aa63b4aade8e5e
+source-git-commit: c1f41fdeb2783cd45dbbffcddee5880464032315
 workflow-type: tm+mt
 source-wordcount: '984'
 ht-degree: 1%
@@ -62,7 +62,7 @@ Brand Concierge은 다음과 같은 기술 자료 소스 유형을 지원합니�
 1. (선택 사항) 지정된 날짜 및 시간의 주별 등 새로 고침 빈도를 예약하여 웹 사이트가 변경될 때 지식 소스를 최신 상태로 유지합니다.
 1. **추가** 또는 **만들기**&#x200B;를 선택합니다.
 
-웹 사이트 링크 Brand Concierge을 만들 때, URL에서 개별, CSV 파일 또는 사이트 맵을 통해 제공하는 시스템 크롤링 지식 소스를 만들고 해당 콘텐츠를 사용하여 지식 소스를 만듭니다. 제공된 URL은 웹 페이지 또는 PDF 문서를 가리킬 수 있습니다.
+웹 사이트 링크 Brand Concierge을 만들 때, URL에 개별, CSV 파일 또는 사이트 맵을 통해 제공하는 시스템 크롤링 지식을 에 만들고 해당 콘텐츠를 사용하여 지식 소스를 만듭니다. 제공된 URL은 웹 페이지 또는 PDF 문서를 가리킬 수 있습니다.
 
 웹 사이트 링크는 전체 웹 사이트를 수집하기 위해 제공된 페이지의 모든 링크를 자동으로 따르지 않습니다. 예를 들어 페이지 URL을 추가하는 것은 페이지가 연결되어 있다는 이유만으로 PDF을 포함하지 않습니다. 해당 문서를 포함하려면 해당 PDF URL을 개별적으로, CSV 파일로, 또는 사이트 맵을 통해 추가합니다.
 
